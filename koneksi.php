@@ -17,3 +17,4 @@ mysqli_set_charset($koneksi, 'utf8mb4');
 function e($nilai) {
     return htmlspecialchars((string)$nilai, ENT_QUOTES, 'UTF-8');
 }
+?>
